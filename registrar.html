@@ -1,0 +1,364 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Registrar | Sistema de Mantenimiento Escolar</title>
+
+<link rel="stylesheet" href="css/estilos.css">
+<script src="js/funciones.js" defer></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+<header class="encabezado">
+
+    <div class="encabezado-superior">
+
+        <div class="logo">
+            <span class="logo-icono">📝</span>
+            <div>
+                <h2>REGISTRO DE REPORTES</h2>
+                <small>SOLICITUDES DE MANTENIMIENTO ESCOLAR</small>
+            </div>
+        </div>
+
+        <div class="estado-sistema">
+            <span class="indicador"></span>
+            Sistema de gestión escolar
+        </div>
+
+    </div>
+
+    <div class="encabezado-titulo">
+        <h1>Registro de Incidencias Escolares</h1>
+        <p>Tu participación es importante para conservar nuestras instalaciones en excelentes condiciones.</p>
+    </div>
+
+</header>
+
+
+<!-- NAVEGACIÓN -->
+<nav class="navegacion">
+
+    <a href="index.html">🏠 Inicio</a>
+    <a href="reportes.html">📋 Reportes</a>
+    <a class="activo" href="registrar.html">📝 Registrar</a>
+    <a href="mantenimiento.html">🔧 Mantenimiento</a>
+    <a href="instalaciones.html">🏢 Instalaciones</a>
+    <a href="contacto.html">📞 Contacto</a>
+
+</nav>
+
+
+<main class="contenedor">
+
+    <!-- PRESENTACIÓN -->
+    <section class="hero">
+
+        <div class="hero-contenido">
+
+            <span class="etiqueta">FORMULARIO INSTITUCIONAL</span>
+
+            <h1>Ayúdanos a mejorar nuestra escuela</h1>
+
+            <p>
+                Si identificas algún desperfecto, problema
+                o situación que necesite atención, utiliza
+                este formulario para comunicarlo al personal
+                encargado del mantenimiento.
+            </p>
+
+            <div class="hero-botones">
+
+                <a href="reportes.html" class="boton boton-principal">
+                    Consultar reportes →
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-imagen">
+            <img
+            src="https://images.unsplash.com/photo-1588072432836-e10032774350?w=900"
+            alt="Espacio educativo">
+        </div>
+
+    </section>
+
+
+    <!-- FORMULARIO -->
+    <section class="seccion">
+
+        <div class="encabezado-seccion">
+
+            <div>
+                <span class="subtitulo">NUEVA SOLICITUD</span>
+                <h2>📋 Formulario de reporte</h2>
+                <p>Proporciona la información necesaria para atender tu solicitud.</p>
+            </div>
+
+            <span class="fecha">📝 Registro nuevo</span>
+
+        </div>
+
+
+        <div class="formulario-panel">
+
+            <div class="formulario-cabecera">
+
+                <div class="formulario-icono">📨</div>
+
+                <div>
+                    <h3>Datos de la incidencia</h3>
+                    <p>Completa todos los campos obligatorios (*)</p>
+                </div>
+
+            </div>
+
+
+            <form onsubmit="registrarReporte(event)">
+
+                <!-- DATOS DEL SOLICITANTE -->
+                <div class="grupo-formulario">
+
+                    <h3 class="titulo-formulario">
+                        👤 Información del solicitante
+                    </h3>
+
+                    <div class="campo">
+                        <label for="nombre">
+                            Nombre del solicitante *
+                        </label>
+
+                        <input
+                        type="text"
+                        id="nombre"
+                        placeholder="Escribe tu nombre completo"
+                        required>
+                    </div>
+
+                </div>
+
+
+                <!-- UBICACIÓN -->
+                <div class="grupo-formulario">
+
+                    <h3 class="titulo-formulario">
+                        🏢 Ubicación del problema
+                    </h3>
+
+                    <div class="campo">
+                        <label for="area">
+                            Área donde ocurre el problema *
+                        </label>
+
+                        <select id="area" required>
+                            <option value="">Seleccionar área</option>
+                            <option>Salón de clases</option>
+                            <option>Baños</option>
+                            <option>Biblioteca</option>
+                            <option>Laboratorio</option>
+                            <option>Patio</option>
+                            <option>Cancha deportiva</option>
+                            <option>Dirección</option>
+                            <option>Otra área</option>
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <!-- TIPO DE PROBLEMA -->
+                <div class="grupo-formulario">
+
+                    <h3 class="titulo-formulario">
+                        🔧 Características de la incidencia
+                    </h3>
+
+                    <div class="campos-dos">
+
+                        <div class="campo">
+
+                            <label for="problema">
+                                Tipo de problema *
+                            </label>
+
+                            <select id="problema" required>
+                                <option value="">Seleccionar problema</option>
+                                <option>Electricidad</option>
+                                <option>Plomería</option>
+                                <option>Mobiliario</option>
+                                <option>Limpieza</option>
+                                <option>Infraestructura</option>
+                                <option>Equipo tecnológico</option>
+                                <option>Otro</option>
+                            </select>
+
+                        </div>
+
+
+                        <div class="campo">
+
+                            <label for="prioridad">
+                                Nivel de prioridad *
+                            </label>
+
+                            <select id="prioridad" required>
+                                <option value="">Seleccionar prioridad</option>
+                                <option>Alta</option>
+                                <option>Media</option>
+                                <option>Baja</option>
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DESCRIPCIÓN -->
+                <div class="grupo-formulario">
+
+                    <h3 class="titulo-formulario">
+                        📄 Descripción del problema
+                    </h3>
+
+                    <div class="campo">
+
+                        <label for="descripcion">
+                            Explica la situación *
+                        </label>
+
+                        <textarea
+                        id="descripcion"
+                        rows="6"
+                        placeholder="Describe detalladamente qué sucedió, dónde se encuentra el problema y qué necesita atención..."
+                        required></textarea>
+
+                        <small class="ayuda">
+                            Proporciona detalles claros para facilitar
+                            la identificación y solución del problema.
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <!-- AVISO -->
+                <div class="aviso-formulario">
+
+                    <span>💡</span>
+
+                    <p>
+                        Antes de enviar, verifica que los datos
+                        sean correctos. Tu reporte ayudará a
+                        identificar las necesidades de nuestra escuela.
+                    </p>
+
+                </div>
+
+
+                <!-- BOTONES -->
+                <div class="acciones-formulario">
+
+                    <button class="boton-enviar" type="submit">
+                        📤 Enviar reporte
+                    </button>
+
+                    <button class="boton-limpiar" type="reset">
+                        ↻ Limpiar formulario
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- INFORMACIÓN ADICIONAL -->
+    <section class="seccion">
+
+        <div class="panel-proposito">
+
+            <div class="proposito-icono">🛡️</div>
+
+            <div>
+
+                <h3>¿Por qué es importante reportar?</h3>
+
+                <p>
+                    Registrar oportunamente los problemas permite
+                    prevenir daños mayores, mejorar la seguridad
+                    y conservar en buen estado los espacios que
+                    utilizamos diariamente para nuestras actividades
+                    escolares.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MENSAJE FINAL -->
+    <section class="compromiso">
+
+        <div>
+            <h2>💙 Tu reporte puede hacer la diferencia.</h2>
+
+            <p>
+                Juntos podemos construir una institución
+                más segura, limpia y agradable.
+            </p>
+        </div>
+
+        <a href="contacto.html" class="boton boton-compromiso">
+            Contáctanos →
+        </a>
+
+    </section>
+
+</main>
+
+
+<!-- PIE DE PÁGINA -->
+<footer class="footer">
+
+    <div class="footer-contenido">
+
+        <div>
+            <h3>🏫 MANTENIMIENTO ESCOLAR</h3>
+            <p>Sistema de Reporte y Mantenimiento Escolar</p>
+        </div>
+
+        <div>
+            <p>Proyecto académico | 2026</p>
+            <p>Gestión, prevención y cuidado de nuestras instalaciones.</p>
+        </div>
+
+    </div>
+
+    <div class="footer-final">
+        © 2026 Sistema de Mantenimiento Escolar | Todos los derechos reservados.
+    </div>
+
+</footer>
+
+</body>
+</html>

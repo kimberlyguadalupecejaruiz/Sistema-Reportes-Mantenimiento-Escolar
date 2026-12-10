@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Inicio | Sistema de Mantenimiento Escolar</title>
+
+<link rel="stylesheet" href="css/estilos.css">
+<script src="js/funciones.js" defer></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+<header class="encabezado">
+
+    <div class="encabezado-superior">
+        <div class="logo">
+            <span class="logo-icono">🏫</span>
+            <div>
+                <h2>MANTENIMIENTO ESCOLAR</h2>
+                <small>GESTIÓN Y SERVICIOS INSTITUCIONALES</small>
+            </div>
+        </div>
+
+        <div class="estado-sistema">
+            <span class="indicador"></span>
+            Sistema de gestión escolar
+        </div>
+    </div>
+
+    <div class="encabezado-titulo">
+        <h1>Sistema de Reporte y Mantenimiento Escolar</h1>
+        <p>Comprometidos con la seguridad, limpieza y bienestar de nuestra comunidad educativa.</p>
+    </div>
+
+</header>
+
+
+<!-- MENÚ DE NAVEGACIÓN -->
+<nav class="navegacion">
+
+    <a class="activo" href="index.html">🏠 Inicio</a>
+    <a href="reportes.html">📋 Reportes</a>
+    <a href="registrar.html">📝 Registrar</a>
+    <a href="mantenimiento.html">🔧 Mantenimiento</a>
+    <a href="instalaciones.html">🏢 Instalaciones</a>
+    <a href="contacto.html">📞 Contacto</a>
+
+</nav>
+
+
+<main class="contenedor">
+
+    <!-- BIENVENIDA -->
+    <section class="hero">
+
+        <div class="hero-contenido">
+
+            <span class="etiqueta">BIENVENIDOS A NUESTRA INSTITUCIÓN</span>
+
+            <h1>Un espacio escolar en mejores condiciones</h1>
+
+            <p>
+                Nuestro objetivo es mantener instalaciones seguras,
+                limpias y funcionales. A través de esta plataforma
+                podrás registrar incidencias, consultar reportes
+                y dar seguimiento a las actividades de mantenimiento.
+            </p>
+
+            <div class="hero-botones">
+                <a class="boton boton-principal" href="registrar.html">
+                    + Registrar un reporte
+                </a>
+
+                <a class="boton boton-secundario" href="reportes.html">
+                    Consultar reportes →
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-imagen">
+            <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=900"
+            alt="Instalaciones de una institución educativa">
+        </div>
+
+    </section>
+
+
+    <!-- INFORMACIÓN GENERAL -->
+    <section class="seccion">
+
+        <div class="encabezado-seccion">
+            <div>
+                <span class="subtitulo">INFORMACIÓN DEL SISTEMA</span>
+                <h2>Resumen general</h2>
+                <p>Consulta el estado actual de los reportes escolares.</p>
+            </div>
+
+            <span class="fecha">📊 Panel de control</span>
+        </div>
+
+
+        <div class="tarjetas">
+
+            <div class="tarjeta tarjeta-azul">
+                <div class="tarjeta-icono">📋</div>
+                <div>
+                    <p>Total de reportes</p>
+                    <h2 id="total">0</h2>
+                    <small>Reportes registrados</small>
+                </div>
+            </div>
+
+
+            <div class="tarjeta tarjeta-naranja">
+                <div class="tarjeta-icono">⏳</div>
+                <div>
+                    <p>Reportes pendientes</p>
+                    <h2 id="pendientes">0</h2>
+                    <small>Requieren atención</small>
+                </div>
+            </div>
+
+
+            <div class="tarjeta tarjeta-verde">
+                <div class="tarjeta-icono">🔧</div>
+                <div>
+                    <p>En mantenimiento</p>
+                    <h2 id="proceso">0</h2>
+                    <small>Trabajos en proceso</small>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROPÓSITO -->
+    <section class="seccion">
+
+        <div class="encabezado-seccion">
+            <div>
+                <span class="subtitulo">NUESTRA INSTITUCIÓN</span>
+                <h2>¿Cuál es nuestro propósito?</h2>
+            </div>
+        </div>
+
+        <div class="panel-proposito">
+
+            <div class="proposito-icono">🎯</div>
+
+            <div>
+                <h3>Mejorar nuestros espacios educativos</h3>
+
+                <p>
+                    Facilitar el registro, organización y seguimiento
+                    de los problemas que se presentan dentro de la
+                    institución, promoviendo soluciones oportunas
+                    y una mejor administración de los recursos.
+                    Buscamos construir un entorno educativo digno,
+                    seguro y agradable para todos.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICIOS -->
+    <section class="seccion">
+
+        <div class="encabezado-seccion">
+            <div>
+                <span class="subtitulo">FUNCIONES PRINCIPALES</span>
+                <h2>¿Qué puedes realizar?</h2>
+                <p>Accede rápidamente a las diferentes herramientas del sistema.</p>
+            </div>
+        </div>
+
+
+        <div class="servicios">
+
+            <a href="registrar.html" class="servicio">
+                <span>📝</span>
+                <h3>Registrar incidencia</h3>
+                <p>Informa sobre desperfectos o problemas escolares.</p>
+                <b>Acceder →</b>
+            </a>
+
+            <a href="reportes.html" class="servicio">
+                <span>📊</span>
+                <h3>Consultar reportes</h3>
+                <p>Revisa las incidencias registradas en el sistema.</p>
+                <b>Acceder →</b>
+            </a>
+
+            <a href="mantenimiento.html" class="servicio">
+                <span>🛠️</span>
+                <h3>Mantenimiento</h3>
+                <p>Consulta las actividades de reparación y atención.</p>
+                <b>Acceder →</b>
+            </a>
+
+            <a href="instalaciones.html" class="servicio">
+                <span>🏢</span>
+                <h3>Instalaciones</h3>
+                <p>Conoce las diferentes áreas de nuestra institución.</p>
+                <b>Acceder →</b>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- COMPROMISO -->
+    <section class="compromiso">
+
+        <div>
+            <h2>💙 ¡Cuidar nuestra escuela es responsabilidad de todos!</h2>
+            <p>
+                Tu participación contribuye a crear instalaciones
+                más limpias, seguras y adecuadas para aprender.
+            </p>
+        </div>
+
+        <a href="contacto.html" class="boton boton-compromiso">
+            Contáctanos →
+        </a>
+
+    </section>
+
+</main>
+
+
+<!-- PIE DE PÁGINA -->
+<footer class="footer">
+
+    <div class="footer-contenido">
+
+        <div>
+            <h3>🏫 MANTENIMIENTO ESCOLAR</h3>
+            <p>Sistema de Reporte y Mantenimiento Escolar</p>
+        </div>
+
+        <div>
+            <p>Proyecto académico | 2026</p>
+            <p>Gestión, prevención y cuidado de nuestras instalaciones.</p>
+        </div>
+
+    </div>
+
+    <div class="footer-final">
+        © 2026 Sistema de Mantenimiento Escolar | Todos los derechos reservados.
+    </div>
+
+</footer>
+
+</body>
+</html>

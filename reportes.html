@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Reportes | Sistema de Mantenimiento Escolar</title>
+
+<link rel="stylesheet" href="css/estilos.css">
+<script src="js/funciones.js" defer></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+<header class="encabezado">
+
+    <div class="encabezado-superior">
+
+        <div class="logo">
+            <span class="logo-icono">📋</span>
+            <div>
+                <h2>REPORTES ESCOLARES</h2>
+                <small>GESTIÓN Y SEGUIMIENTO DE INCIDENCIAS</small>
+            </div>
+        </div>
+
+        <div class="estado-sistema">
+            <span class="indicador"></span>
+            Sistema de gestión escolar
+        </div>
+
+    </div>
+
+    <div class="encabezado-titulo">
+        <h1>Administración de Reportes Escolares</h1>
+        <p>Consulta, organiza y da seguimiento a las incidencias de nuestra institución.</p>
+    </div>
+
+</header>
+
+
+<!-- MENÚ DE NAVEGACIÓN -->
+<nav class="navegacion">
+
+    <a href="index.html">🏠 Inicio</a>
+    <a class="activo" href="reportes.html">📋 Reportes</a>
+    <a href="registrar.html">📝 Registrar</a>
+    <a href="mantenimiento.html">🔧 Mantenimiento</a>
+    <a href="instalaciones.html">🏢 Instalaciones</a>
+    <a href="contacto.html">📞 Contacto</a>
+
+</nav>
+
+
+<main class="contenedor">
+
+    <!-- PRESENTACIÓN -->
+    <section class="hero">
+
+        <div class="hero-contenido">
+
+            <span class="etiqueta">CONTROL Y ORGANIZACIÓN</span>
+
+            <h1>Seguimiento de incidencias escolares</h1>
+
+            <p>
+                En este apartado podrás consultar los reportes
+                registrados, identificar las áreas que necesitan
+                atención y conocer el estado de cada solicitud
+                de mantenimiento.
+            </p>
+
+            <div class="hero-botones">
+
+                <a href="registrar.html" class="boton boton-principal">
+                    + Nuevo reporte
+                </a>
+
+                <a href="mantenimiento.html" class="boton boton-secundario">
+                    Ver mantenimiento →
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-imagen">
+            <img
+            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900"
+            alt="Espacio de trabajo administrativo">
+        </div>
+
+    </section>
+
+
+    <!-- RESUMEN -->
+    <section class="seccion">
+
+        <div class="encabezado-seccion">
+
+            <div>
+                <span class="subtitulo">CONTROL DE INCIDENCIAS</span>
+                <h2>Resumen de reportes</h2>
+                <p>Información general de las solicitudes registradas.</p>
+            </div>
+
+            <span class="fecha">📊 Panel de reportes</span>
+
+        </div>
+
+
+        <div class="tarjetas">
+
+            <div class="tarjeta tarjeta-azul">
+
+                <div class="tarjeta-icono">📋</div>
+
+                <div>
+                    <p>Total de reportes</p>
+                    <h2 id="total">0</h2>
+                    <small>Solicitudes registradas</small>
+                </div>
+
+            </div>
+
+
+            <div class="tarjeta tarjeta-naranja">
+
+                <div class="tarjeta-icono">⏳</div>
+
+                <div>
+                    <p>Reportes pendientes</p>
+                    <h2 id="pendientes">0</h2>
+                    <small>Esperando atención</small>
+                </div>
+
+            </div>
+
+
+            <div class="tarjeta tarjeta-verde">
+
+                <div class="tarjeta-icono">🔧</div>
+
+                <div>
+                    <p>En mantenimiento</p>
+                    <h2 id="proceso">0</h2>
+                    <small>Trabajos en proceso</small>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TABLA DE REPORTES -->
+    <section class="seccion">
+
+        <div class="encabezado-seccion">
+
+            <div>
+                <span class="subtitulo">REGISTRO INSTITUCIONAL</span>
+                <h2>📑 Lista de reportes</h2>
+                <p>Consulta y administra las incidencias de la escuela.</p>
+            </div>
+
+        </div>
+
+
+        <div class="panel panel-reportes">
+
+            <div class="informacion-tabla">
+
+                <div class="informacion-icono">📌</div>
+
+                <div>
+                    <h3>Control de solicitudes</h3>
+                    <p>
+                        Revisa los datos de cada reporte y actualiza
+                        su estado de atención cuando sea necesario.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="tabla">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Solicitante</th>
+                            <th>Área</th>
+                            <th>Problema</th>
+                            <th>Prioridad</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="listaReportes"></tbody>
+
+                </table>
+
+            </div>
+
+
+            <p id="sinReportes" class="sin-reportes">
+                📂 Todavía no existen reportes registrados.
+                <br>
+                Cuando se registre una solicitud, aparecerá en esta tabla.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- INFORMACIÓN -->
+    <section class="seccion">
+
+        <div class="panel-proposito">
+
+            <div class="proposito-icono">💡</div>
+
+            <div>
+                <h3>Importancia del seguimiento</h3>
+
+                <p>
+                    Mantener actualizados los reportes permite
+                    identificar las necesidades de la institución,
+                    organizar las actividades de mantenimiento
+                    y atender oportunamente los problemas que
+                    afectan a nuestra comunidad educativa.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MENSAJE FINAL -->
+    <section class="compromiso">
+
+        <div>
+            <h2>💙 Una escuela en buenas condiciones es tarea de todos.</h2>
+            <p>
+                Reportar, atender y prevenir ayuda a construir
+                un mejor espacio educativo.
+            </p>
+        </div>
+
+        <a href="contacto.html" class="boton boton-compromiso">
+            Contactar →
+        </a>
+
+    </section>
+
+</main>
+
+
+<!-- PIE DE PÁGINA -->
+<footer class="footer">
+
+    <div class="footer-contenido">
+
+        <div>
+            <h3>🏫 MANTENIMIENTO ESCOLAR</h3>
+            <p>Sistema de Reporte y Mantenimiento Escolar</p>
+        </div>
+
+        <div>
+            <p>Proyecto académico | 2026</p>
+            <p>Gestión, prevención y cuidado de nuestras instalaciones.</p>
+        </div>
+
+    </div>
+
+    <div class="footer-final">
+        © 2026 Sistema de Mantenimiento Escolar | Todos los derechos reservados.
+    </div>
+
+</footer>
+
+</body>
+</html>
+<script src="js/funciones.js" defer></script>
